@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ supplier.name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>{{ supplier.name }}</h1>
+    <p>Location: {{ supplier.location }}</p>
+    <p>Price per ton: ₹{{ supplier.price_per_ton }}</p>
+    <a href="/">← Back to Home</a>
+</body>
+</html>

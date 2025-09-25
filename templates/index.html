@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mristhik Scrap-Iron Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Mristhik Scrap-Iron Hub</h1>
+    <ul>
+        {% for supplier in suppliers %}
+            <li>
+                <a href="/supplier/{{ supplier.id }}">{{ supplier.name }}</a> - {{ supplier.location }} - ₹{{ supplier.price_per_ton }}/ton
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
